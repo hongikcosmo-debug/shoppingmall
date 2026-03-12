@@ -1,0 +1,19 @@
+[
+  {
+    "id": 1,
+    "name": "Oak Wood 3-Tier Drawer",
+    "price": "345,000",
+    "image": "img/drawer.png",
+    "detailImages": [
+      "img/top1_02.jpg",
+      "img/top1_05.jpg",
+      "img/storage.png"
+    ],
+    "specs": {
+      "크기": "W1200 x D400 x H800mm",
+      "소재": "천연 오크 원목",
+      "구성": "3단 서랍장 1EA",
+      "배송": "화물차 직접배송"
+    }
+  }
+]
